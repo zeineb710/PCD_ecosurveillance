@@ -2,7 +2,6 @@
 
 Plateforme intelligente de surveillance environnementale — Détection automatique des infractions de jet de déchets par vision par ordinateur et IA.
 
-Projet de fin d'études — ENSI (École Nationale des Sciences de l'Informatique) — Promotion 2025/2026
 
 ---
 
